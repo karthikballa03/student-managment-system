@@ -1,0 +1,18 @@
+
+# Java compiled files
+*.class
+
+# IDE settings
+.vscode/
+
+# Extracted MySQL connector source
+backend/lib/mysql-connector-j-26.10.0/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
